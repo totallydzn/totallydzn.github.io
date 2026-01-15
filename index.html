@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design Portfolio & Thumbnail Store</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; background: #0b0b12; color: #f2f2f7; }
+    a { color: inherit; }
+    header { background: linear-gradient(135deg, #6c63ff, #2d2aa8); color: #fff; padding: 3rem 1.5rem; text-align: center; }
+    header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+    header p { opacity: 0.9; max-width: 700px; margin: 0.5rem auto 0; }
+
+    nav { backdrop-filter: blur(8px); background: rgba(20,20,35,0.7); padding: 0.8rem 1.5rem; display: flex; gap: 1.2rem; justify-content: center; border-bottom: 1px solid rgba(255,255,255,0.08); position: sticky; top: 0; z-index: 10; }
+    nav a { text-decoration: none; font-weight: 600; padding: 0.25rem 0.5rem; }
+    nav a:hover { text-decoration: underline; }
+
+    section { max-width: 1050px; margin: 2rem auto; padding: 0 1.25rem; }
+    h2 { margin-bottom: 0.65rem; }
+
+    .card { background: linear-gradient(180deg, #141427, #0f0f1d); border-radius: 18px; padding: 1.5rem; margin-bottom: 1.25rem; box-shadow: 0 18px 40px rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.06); }
+
+    .btn { display: inline-block; padding: 0.55rem 1.2rem; border-radius: 999px; background: #6c63ff; color: #fff; text-decoration: none; font-weight: bold; border: 0; cursor: pointer; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+
+    .thumb-card img { width: 100%; border-radius: 16px; }
+    .price { font-weight: 800; font-size: 1.1rem; margin: 0.5rem 0; }
+
+    .badge { font-size: 0.75rem; padding: 0.2rem 0.55rem; border-radius: 999px; background: #2d2aa8; display: inline-block; margin-bottom: 0.35rem; }
+
+    form input, form textarea, form select { width: 100%; padding: 0.6rem; border-radius: 12px; border: 1px solid rgba(255,255,255,0.15); background: #0b0b12; color: #fff; margin-top: 0.35rem; }
+
+    footer { text-align: center; padding: 2rem 1rem; font-size: 0.9rem; color: #aaa; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Design Portfolio & Thumbnail Store</h1>
+    <p>Browse my best work, and buy ready‑made thumbnails. Extra fees apply for custom changes like player skins, text updates, or layout edits.</p>
+  </header>
+
+  <nav>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#store">Store</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="portfolio">
+    <div class="card">
+      <h2>Portfolio</h2>
+      <p>A selection of my recent design work. More items coming soon.</p>
+      <div class="grid">
+        <div class="thumb-card card">
+          <span class="badge">YouTube Thumbnail</span>
+          <img src="placeholder-1.jpg" alt="Thumbnail example 1" />
+          <p>High‑contrast gaming thumbnail</p>
+        </div>
+        <div class="thumb-card card">
+          <span class="badge">Banner</span>
+          <img src="placeholder-2.jpg" alt="Banner example" />
+          <p>Clean channel banner layout</p>
+        </div>
+        <div class="thumb-card card">
+          <span class="badge">Logo</span>
+          <img src="placeholder-3.jpg" alt="Logo example" />
+          <p>Mascot style logo concept</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="store">
+    <div class="card">
+      <h2>Premade Thumbnail Store</h2>
+      <p>Choose a premade design. After purchase, you can request optional changes for an extra fee (skin swaps, text edits, background changes, etc.).</p>
+
+      <div class="grid">
+        <div class="card">
+          <img src="product-1.jpg" alt="Premade thumbnail 1" />
+          <p class="price">$40 AUD</p>
+          <p>Bright action thumbnail – space for title and player render.</p>
+          <a class="btn" href="#contact">Buy / Enquire</a>
+        </div>
+
+        <div class="card">
+          <img src="product-2.jpg" alt="Premade thumbnail 2" />
+          <p class="price">$40 AUD</p>
+          <p>Clean minimalist thumbnail – best for tutorial or showcase videos.</p>
+          <a class="btn" href="#contact">Buy / Enquire</a>
+        </div>
+
+        <div class="card">
+          <img src="product-3.jpg" alt="Premade thumbnail 3" />
+          <p class="price">$40 AUD</p>
+          <p>High‑energy gaming thumbnail with bold text zone.</p>
+          <a class="btn" href="#contact">Buy / Enquire</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="card">
+      <h2>Pricing & Extras</h2>
+      <ul>
+        <li><strong>Premade thumbnail:</strong> $40 AUD</li>
+        <li><strong>Skin or character change:</strong> +$5 AUD each</li>
+        <li><strong>Major text/layout change:</strong> +$5–$15 AUD depending on complexity</li>
+        <li><strong>Full custom thumbnail from scratch:</strong> Contact for quote</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="card">
+      <h2>Buy / Order / Contact</h2>
+      <p>Use this form to order a premade thumbnail, request edits, or ask a question.</p>
+      <form>
+        <label>Your name</label>
+        <input type="text" placeholder="Your name" />
+
+        <label>Email</label>
+        <input type="email" placeholder="you@example.com" />
+
+        <label>Order type</label>
+        <select>
+          <option>Buy premade thumbnail</option>
+          <option>Premade + edits</option>
+          <option>Full custom thumbnail</option>
+          <option>Question only</option>
+        </select>
+
+        <label>Message / Details</label>
+        <textarea rows="5" placeholder="Tell me which product, what edits you want, or your custom idea"></textarea>
+
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Portfolio & Thumbnail Store. All rights reserved.</p>
+  </footer>
+</body>
+</html>
